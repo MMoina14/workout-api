@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+env/
+venv/
+ENV/
+.Python
+
+# Pipenv
+Pipfile.lock
+
+# Flask
+instance/
+.webassets-cache
+
+# SQLite
+*.db
+*.sqlite3
+
+# Migration (keep folder, ignore compiled)
+server/migrations/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

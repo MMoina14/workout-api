@@ -1,0 +1,18 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+Flask = "3.0.3"
+Flask-Migrate = "4.0.7"
+flask-sqlalchemy = "3.1.1"
+Werkzeug = "3.0.3"
+marshmallow = "3.20.1"
+ipdb = "0.13.9"
+python-dotenv = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"
